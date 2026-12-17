@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Astro</title>
+        <meta content="" name="description">
+        <meta content="" name="keywords">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta content="telephone=no" name="format-detection">
+        <meta name="HandheldFriendly" content="true">
+        <meta name="theme-color" content="#ffffff">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=block" rel="stylesheet">
+        <link href="static/css/main.min.css" rel="stylesheet" type="text/css">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+    </head>
+
+    <body>
+        <!-- ------------------------------ TEMPLATE START SCREEN -------------------------------->
+        <div class="w-root">
+            <div class="w-page">
+                <div class="w-page__start-screen">
+                    <!-- ---------------  Top part page ----------------->
+                    <!-- begin header-->
+                    <header class="c-header c-header--no-border">
+                        <div class="c-header__inner">
+                            <div class="c-header__cell">
+                                <!-- begin logo-->
+                                <a class="c-logo" href="#">
+                                    <img src="static/img/general/logo.svg" alt="Astro" width="90" height="20">
+                                </a>
+                                <!-- end logo-->
+                            </div>
+                        </div>
+                    </header>
+                    <!-- end header-->
+                    <!-- ---------------  Content part page ----------------->
+                    <!-- begin start-screen-->
+                    <div class="c-start-screen">
+                        <div class="c-start-screen__inner">
+                            <div class="c-start-screen__main">
+                                <div class="w-column-gap-sm u-text-center">
+                                    <!-- begin title-->
+                                    <h2 class="c-title c-title--md"><span class="u-text-highlight">See the Face</span> of<br>Your Soulmate</h2>
+                                    <!-- end title-->
+                                    <!-- begin subtitle-->
+                                    <p class="c-subtitle">A pencil-style sketch based on your birth chart</p>
+                                    <!-- end subtitle-->
+                                    <!-- begin anim-eyes-->
+                                    <div class="c-anim-eyes" aria-hidden="true">
+                                        <div class="c-anim-eyes__view">
+                                            <div class="c-anim-eyes__scene">
+                                                <img class="c-anim-eyes__portrait" src="static/img/general/eyes-male.webp" width="1400" height="700" alt="" decoding="async" fetchpriority="high" />
+                                                <div class="c-anim-eyes__sheet c-anim-eyes__sheet--bottom"></div>
+                                                <div class="c-anim-eyes__sheet c-anim-eyes__sheet--top"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <script>
+                                        (function () {
+                                              var hero = document.currentScript.previousElementSibling;
+                                          
+                                              if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                                                  return;
+                                              }
+                                          
+                                              hero.classList.add('is-armed');
+                                          
+                                              var img = hero.querySelector('.c-anim-eyes__portrait');
+                                              var done = false;
+                                          
+                                              function open() {
+                                                  if (done) {
+                                                      return;
+                                                  }
+                                          
+                                                  done = true;
+                                                  requestAnimationFrame(function () {
+                                                      requestAnimationFrame(function () {
+                                                          hero.classList.add('is-open');
+                                                      });
+                                                  });
+                                              }
+                                          
+                                              (img && img.decode ? img.decode() : Promise.resolve()).then(open, open);
+                                              setTimeout(open, 2500);
+                                          })();
+                                    </script>
+                                    <!-- end anim-eyes-->
+                                    <!-- begin rating-->
+                                    <div class="c-rating"><strong>Excellent</strong>
+                                        <img class="c-image" src="static/img/general/rating-4-5.svg" alt="4.6 out of 5" width="88" height="16" /><span><strong>4.6</strong>
+                        out of
+                        <strong>16,836</strong>
+                        reviews</span>
+                                    </div>
+                                    <!-- end rating-->
+                                    <button class="c-btn" type="button">Let's begin
+                                    </button>
+                                    <!-- begin stats-->
+                                    <ul class="c-stats">
+                                        <li class="c-stats__item"><strong class="c-stats__value">12K+</strong>
+                                            5 star reviews
+                                        </li>
+                                        <li class="c-stats__item"><strong class="c-stats__value">1M+</strong>
+                                            Users’ choice
+                                        </li>
+                                    </ul>
+                                    <!-- end stats-->
+                                </div>
+                            </div>
+                            <div class="c-start-screen__bottom">
+                                <div class="w-column-gap-xs">
+                                    <!-- begin help-msg-->
+                                    <p class="c-help-msg">
+                                        By continuing, you agree to our
+
+                                        <a class="c-link c-link--secondary c-link--underline" href="#">Terms &amp; Conditions</a>
+                                        and
+
+                                        <a class="c-link c-link--secondary c-link--underline" href="#">Privacy Notice</a>. Have a question? Reach our support team
+
+                                        <a class="c-link c-link--secondary c-link--underline" href="#">here</a>.
+                                    </p>
+                                    <!-- end help-msg-->
+                                    <!-- begin help-msg-->
+                                    <p class="c-help-msg">For entertainment purposes only
+                                    </p>
+                                    <!-- end help-msg-->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end start-screen-->
+                </div>
+                <!-- begin section-->
+                <section class="c-section c-section--sm">
+                    <div class="w-centered">
+                        <div class="w-column-gap-sm">
+                            <!-- begin title-->
+                            <h1 class="c-title">Zodiac Love Match: Does Your Heart Agree with Your Chart?</h1>
+                            <!-- end title-->
+                            <p class="u-text-sm u-mt-0">A zodiac love match goes beyond "Fire and Air are great together." It's about whether your Venus speaks the same language as theirs. Whether your Moon finds comfort in their energy. Whether your Mars ignites when they walk
+                                in the room. Our quiz measures all of it — in 60 seconds.</p>
+                            <!-- begin rounded-box-->
+                            <div class="c-rounded-box">
+                                <img class="c-image" src="static/img/general/hearts.png" alt="" width="120" height="120" />
+                            </div>
+                            <!-- end rounded-box-->
+                            <p class="u-text-sm u-mt-0">Zodiac Love Match — The Planets That Govern Romance. Your zodiac love match is primarily determined by three planets: Venus (attraction, love language, and what you find beautiful), the Moon (emotional needs, comfort patterns,
+                                and vulnerability), and Mars (desire, pursuit, and how you handle conflict). When your Venus harmonizes with someone's Mars, there's instant romantic and physical chemistry. When your Moon aligns with their Sun, emotional
+                                understanding comes naturally. When your Mars squares their Venus, there's tension — but it's the kind of tension that keeps passion alive. Our quiz reads your Venus, Moon, and Mars placements and compares them against
+                                the zodiac to identify your strongest love matches and explain why they work.</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- end section-->
+                <!-- ---------------  Bottom part page ----------------->
+                <!-- begin footer-->
+                <footer class="c-footer">
+                    <div class="c-footer__section">
+                        <div class="c-footer__inner">
+                            <!-- begin logo-->
+                            <a class="c-logo" href="#">
+                                <img src="static/img/general/logo.svg" alt="Astro" width="90" height="20">
+                            </a>
+                            <!-- end logo-->
+                            <nav class="c-footer__nav">
+                                <ul class="c-footer__menu">
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">Terms of Use</a>
+                                    </li>
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">Privacy Policy</a>
+                                    </li>
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">Payment Terms</a>
+                                    </li>
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">FAQ</a>
+                                    </li>
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">Contact Us</a>
+                                    </li>
+                                    <li>
+                                        <a class="c-link c-link--secondary" href="#">Money Back Policy</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="c-footer__section">
+                        <div class="c-footer__inner">
+                            <p class="c-footer__note">Astrological readings are for entertainment purposes only and should not be used as a substitute for professional advice!</p>
+                            <p class="c-footer__note">Copyright © 2024-2026 AppAstro. All rights reserved. All trademarks referenced herein are the properties of their respective owners.</p>
+                        </div>
+                    </div>
+                </footer>
+                <!-- end footer-->
+            </div>
+        </div>
+        <!-- --------------- Outside part page ----------------->
+        <!-- Including js files-->
+
+
+        <script src="static/js/separate-js/jquery-3.7.1.min.js"></script>
+        <script src="static/js/separate-js/bootstrap.bundle.min.js"></script>
+        <script src="static/js/separate-js/main.js"></script>
+        <script src="static/js/separate-js/animations.js"></script>
+    </body>
+
+</html>
