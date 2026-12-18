@@ -18,3 +18,6 @@ phantomjsdriver.log
 .vscode
 
 .claude
+
+build/
+builds/

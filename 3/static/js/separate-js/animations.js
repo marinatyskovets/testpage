@@ -412,6 +412,68 @@ var animZodiacWheel = (function () {
 })();
 
 
+var animZodiacScene = (function () {
+    var maxWait = 1500;
+
+    var waitForImages = function (root) {
+        var images = Array.prototype.filter.call(root.querySelectorAll('img'), function (img) {
+            return !img.complete;
+        });
+        var left = images.length;
+        var done = false;
+
+        if (!left) {
+            return;
+        }
+
+        var start = function () {
+            if (!done) {
+                done = true;
+                root.classList.remove('is-loading');
+            }
+        };
+
+        var onImage = function () {
+            left--;
+
+            if (left <= 0) {
+                start();
+            }
+        };
+
+        root.classList.add('is-loading');
+        images.forEach(function (img) {
+            img.addEventListener('load', onImage);
+            img.addEventListener('error', onImage);
+        });
+        setTimeout(start, maxWait);
+    };
+
+    var initialize = function () {
+        var items = document.querySelectorAll('.c-anim-zodiac-scene');
+        var observer = 'IntersectionObserver' in window
+            ? new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    entry.target.classList.toggle('is-paused', !entry.isIntersecting);
+                });
+            })
+            : null;
+
+        items.forEach(function (root) {
+            waitForImages(root);
+
+            if (observer) {
+                observer.observe(root);
+            }
+        });
+    };
+
+    return {
+        initialize: initialize
+    };
+})();
+
+
 var animHeroPhoto = (function () {
     var config = {
         scale: 1.9,
